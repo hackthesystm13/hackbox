@@ -177,3 +177,4 @@ opencti	blue	OpenCTI	docker	opencti/platform	docker compose up
 rita	blue	RITA	git	github.com/activecm/rita	rita import pcap/ db
 atomic-red-team	blue	Atomic_Red_Team	git	github.com/redcanaryco/atomic-red-team	cd atomics && ./run_all.sh
 sigma	blue	Sigma	git	github.com/SigmaHQ/sigma	ls rules/
+badtool	web	BadTool	nonsense	x	bad usage
