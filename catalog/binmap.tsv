@@ -1,0 +1,14 @@
+id	binary
+httpx	httpx-toolkit
+certipy	certipy
+interactsh	interactsh-client
+burpsuite	burpsuite
+zaproxy	zaproxy
+metasploit	msfconsole
+msfvenom	msfvenom
+bloodhound	bloodhound-python
+impacket	impacket-secretsdump
+seclists	/usr/share/seclists
+hashid	hashid
+ldapdomaindump	ldapdomaindump
+sharphound	/usr/share/hackbox-sharphound

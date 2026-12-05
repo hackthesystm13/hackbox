@@ -1,0 +1,15 @@
+recon build-essential libpcap-dev libssl-dev git curl unzip jq python3-pip pipx golang cargo ruby
+osint python3-pip pipx git jq curl unzip libimage-exiftool-perl
+web python3-pip pipx git curl jq ruby ruby-dev build-essential libcurl4-openssl-dev
+network build-essential libpcap-dev libssl-dev git curl unzip nmap netcat-openbsd socat tcpdump
+ad python3-pip pipx git curl unzip libkrb5-dev build-essential smbclient ldap-utils
+creds build-essential libssl-dev libpcap-dev hashcat john
+wordlists git curl unzip
+cloud python3-pip pipx git curl unzip jq awscli
+wireless build-essential libpcap-dev libssl-dev libnl-3-dev libnl-genl-3-dev git curl
+exploit ruby ruby-dev build-essential libpcap-dev git curl unzip
+c2 build-essential golang git curl unzip mingw-w64
+re build-essential gdb python3-pip pipx git curl unzip openjdk-17-jdk
+forensics python3-pip pipx git curl unzip libewf-dev sleuthkit
+mobile build-essential openjdk-17-jdk python3-pip pipx git curl unzip
+blue python3-pip pipx git curl unzip jq
